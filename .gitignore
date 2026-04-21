@@ -1,0 +1,44 @@
+# Qt
+*.user
+*.pro.user.*
+
+# Build directories
+build/
+debug/
+release/
+*_build_*/
+
+# Object files
+*.o
+*.obj
+
+# Compiled files
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Qt Creator
+*.autosave
+*.swp
+*~
+
+# Database
+*.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
